@@ -1,0 +1,2 @@
+# ai-competitor-tracker
+CCCC
